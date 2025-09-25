@@ -1,0 +1,205 @@
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(90deg, #e2e2e2,#c9d6ff);
+}
+
+.container{
+    position: relative;
+    background: white;
+    padding: 45px;
+    height: 550px;
+    width: 850px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+    display: flex;
+    
+}
+
+
+.form-box-register{
+    position: absolute;
+    /* border: 1px solid black;  */
+    /* position: relative; */
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px;
+    max-height: fit-content;
+}
+
+/* .form-box-register{
+    opacity: 1;
+    z-index: 2;
+} */
+
+
+
+.form-box-register h1,.form-box-login h1{
+    text-align: center;
+    font-size: 35px;
+    margin: 30px;
+    
+}
+
+.register-box{
+    position: relative;
+    margin-bottom: 24px;    
+}
+
+.register-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(62, 61, 61);
+}
+
+#reg-username, #reg-email, #reg-password{
+    width: 320px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background:rgb(244, 242, 242);
+}
+
+#reg-username:focus, #reg-email:focus, #reg-password:focus{
+    outline: none;
+    border: 2px solid #7494ec; 
+    /* box-shadow: 0 0 5px rgba(106, 90, 205, 0.2); */
+}
+
+.btn{
+    width: 320px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: medium;
+    background: #7494ec;
+    color: white;
+    box-shadow: 0px 1px 6px rgba(0,0,0,0.3);
+    transition: 0.2s all;
+    cursor: pointer;
+}
+.btn:hover{
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.form-box-register p{
+    text-align: center;
+    margin: 15px;
+}
+
+.social-icon{
+    position: absolute;
+    left: 65px;
+    display: flex;
+    gap: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    
+}
+.social-icon i{
+    transition: 0.2s all;
+    color: rgb(62, 61, 61)
+}
+
+.social-icon i:hover{
+    transform: scale(1.15);
+}
+.social-icon i:active{
+    color: grey;
+}
+
+/* LOGIN BOX */
+.form-box-login{
+    position: absolute;
+    right: 40px;
+    top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-height: fit-content;
+    margin: 20px;
+    /* border: 1px solid black;  */
+}
+
+/* .form-box-login{
+    opacity: 0;
+    z-index: 1;
+} */
+
+.login-box{
+    position: relative;
+    margin-bottom: 24px; 
+}
+.login-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(62, 61, 61);
+}
+
+#login-username, #login-password{
+    width: 320px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background:rgb(244, 242, 242);
+}
+
+#login-username:focus, #login-password:focus{
+    outline: none;
+    border: 2px solid #7494ec; 
+    /* box-shadow: 0 0 5px rgba(106, 90, 205, 0.2); */
+}
+
+.forget-box {
+    text-align: center;
+}
+.forget-box a{
+    color: black;
+    cursor: pointer;
+}
+.forget-box a:hover{
+    text-decoration: underline;
+}
+
+.form-box-login p{
+    text-align: center;
+    margin: 15px;
+}
+
+/* TOGGLE PANEL */
+.toggle-mover{
+    background-color: #7494ec;
+    position: absolute;
+    z-index: 99999999999;
+    height: 100%;
+    width: 50%;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 5%;
+}

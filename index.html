@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&family=Poppins:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <!-- REGISTRATION BOX -->
+            <div class="form-box-register">
+                <h1>Registration</h1>
+                <form action="#" method="GET">
+                    <div class="register-box">
+                        <label for="reg-username"></label>
+                        <input type="text" id="reg-username" name="username" placeholder="Username" required>
+                        <i class="fa-solid fa-user"></i>
+                        <br>
+                    </div>
+                    <div class="register-box">
+                        <label for="reg-email"></label>
+                        <input type="email" id="reg-email" name="email" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"  placeholder="Email" required>
+                        <i class="fa-solid fa-envelope"></i>
+                        <br>
+                    </div>
+                    <div class="register-box">
+                        <label for="reg-password"></label>
+                        <input type="password" id="reg-password" name="password" placeholder="Password" required>
+                        <i class="fa-solid fa-eye-slash"></i> 
+                        <!-- <i class="fa-solid fa-eye"></i> -->
+                        <br>
+                    </div>
+                    <button type="submit" class="btn">Register</button>
+                    <p>or register with social platforms</p>
+                    
+                    <div class="social-icon">
+                        <a href="#"><i class="fa-brands fa-google"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- LOGIN BOX -->
+            <div class="form-box-login">
+                <h1>Login</h1>
+                <form action="#" method="GET">
+                    <div class="login-box">
+                        <label for="login-username"></label>
+                        <input type="text" id="login-username" name="username" placeholder="Username" required>
+                        <i class="fa-solid fa-user"></i>
+                        <br>
+                    </div>
+                    <div class="login-box">
+                        <label for="login-password"></label>
+                        <input type="password" id="login-password" name="password" placeholder="Password" required>
+                        <i class="fa-solid fa-eye-slash"></i>
+                        <!-- <i class="fa-solid fa-eye"></i> -->
+                        <br>
+                    </div>
+                    <div class="forget-box">
+                        <a href="#">Forget Password?</a>
+                    </div>
+                    <br>
+                    <button type="submit" class="btn">Login</button>
+                    <p>or register with social platforms</p>
+                    
+                    <div class="social-icon">
+                        <a href="#"><i class="fa-brands fa-google"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </form>
+            </div> 
+        </div>
+        <!-- TOGGLE MOVER -->
+         <div class="toggle-mover">
+            <h1 class="change-toggle" data-current="login">Register</h1>
+         </div>
+        <!-- TOGGLE PANEL -->
+        <!-- <div class="toggle-box"> -->
+            <!-- right-panel right-toggle -->
+            <!-- <div class="toggle-panel toggle-right">
+                <h1>Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button class="toggle-btn login-btn">Login</button>
+            </div> -->
+            
+            <!-- left-panel left-toggle -->
+            <!-- <div class="toggle-panel toggle-left">
+                <h1>Hello, Welocme!</h1>
+                <p>Don't have an account?</p>
+                <button class="toggle-btn register-btn">Register</button>
+            </div> -->
+        <!-- </div> -->
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
